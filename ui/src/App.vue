@@ -5,17 +5,18 @@ import Title from "./components/title.vue"
 import SearchBar from './components/searchBar.vue';
 import result from './components/result.vue'
 
-const isClicked = ref(false)
+
 const searchText = ref('')
-const result = ref('')
+const response = ref('')
 
-function submit() {
 
-  text = fetch('http://127.0.0.1:8000/submit', {
+async function submit() {
+
+  const res = await fetch(`http://127.0.0.1:8000/submit?query=${encodeURIComponent(searchText.value)}`, {
     method:'POST'
   })
-  result = text.json()
-  return result
+  response.value = await res.json()
+  
 
 }
 
@@ -24,24 +25,23 @@ function submit() {
 <template>
   <div>
    <Title>
-
    </Title>
-   <SearchBar v-model="searchText">
 
+   <SearchBar v-model="searchText">
    </SearchBar>
+
    <div>
     <br>
-
    </div>
+
     <Cbutton @click="submit">
       Submit
     </Cbutton>
+   
+    <result :model-value="response" />
+
   </div>
 
-
-  <div>
-    <result v-model="result"></result>
-  </div>
 </template>
 
 <style>

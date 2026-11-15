@@ -77,5 +77,5 @@ def pipeline(query:str):
 
 
 if __name__ == "__main__":
-    return __name__
+    pass;
 
