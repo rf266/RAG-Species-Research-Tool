@@ -1,12 +1,15 @@
 <script setup>
+const props = defineProps(['modelValue'])
+const emit = defineEmits(['update:modelValue'])
+
 </script>
 
 
 <template>
     <div>
-        <input type="text" placeholder="enter kws"/>
+        <input :value="props.modelValue"
+        @input="emit('update:modelValue', $event.target.value)" type="text" placeholder="enter kws"/>
         <br>
-    </br>
     </div>
 </template>
 
@@ -19,6 +22,6 @@ input {
     font-family: Georgia;
     border-radius: 3px;
     border-color:cornflowerblue;
-    border-top-color: cornflowerblue;
+
 }
 </style>

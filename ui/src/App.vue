@@ -3,7 +3,7 @@ import Cbutton from './components/cbutton.vue';
 import {ref} from 'vue'
 import Title from "./components/title.vue"
 import SearchBar from './components/searchBar.vue';
-import result from './components/result.vue'
+import Result from './components/result.vue'
 
 
 const searchText = ref('')
