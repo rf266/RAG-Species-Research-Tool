@@ -3,9 +3,7 @@
 </script>
 
 <template>
-    <div>
-        <h1>Species Conservation Research Tool</h1>
-    </div>
+    
 </template>
 
 
