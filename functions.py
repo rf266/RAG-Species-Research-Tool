@@ -11,8 +11,7 @@ from pinecone.grpc import PineconeGRPC
 from llama_index.vector_stores.pinecone import PineconeVectorStore
 load_dotenv()
 from llama_index.embeddings.huggingface_api import HuggingFaceInferenceAPIEmbedding
-import nest_asyncio
-nest_asyncio.apply()
+
 from llama_index.core import VectorStoreIndex
 from llama_index.core.postprocessor import SentenceTransformerRerank
 from llama_index.core.vector_stores import MetadataFilters, ExactMatchFilter

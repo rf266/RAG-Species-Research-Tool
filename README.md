@@ -42,6 +42,7 @@ Requests docs
 HuggingFace docs
 Pinecone docs
 Vue.js docs
+Marked docs (js library to parse markdown LLM response)
 Various pages on W3 schools and GeeksForGeeks - Vue and CSS
 
 - Papers/documents from various online sources including government/research organisations
