@@ -55,7 +55,7 @@ def pipeline(query:str):
     rerank = SentenceTransformerRerank(model="cross-encoder/ms-marco-MiniLM-L4-v2", top_n=7)
 
 
-    prompt_instructions = f'You are a part of a conservation research RAG assistant - improve the prompt for the LLM to yield better results. The user has entered the prompt below:\n {query} \n The prompt could have limitations such as being too specific where the corpus may not have information on the exact species or too generalised for a corpus detailing technical insights into species conservation. It may also not provide constraints and rules to the LLM \n Your job is to enhance the query so that RAG retrieval returns interesting points of discussion. Ensure you mention that all information must be backed by citations sourced only from the actual RAG vector database, tell it to recognise levels of uncertainty of information due to the corpus and a breakdown of information reasoning which does not go beyond species conservation. \n in Ensure the new prompt is between 50-60 words max. \nOnly return the prompt text.'
+    prompt_instructions = f'You are a part of a conservation research RAG assistant - improve the prompt for the LLM to yield better results. The user has entered the prompt below:\n {query} \n The prompt could have limitations such as being too specific where the corpus may not have information on the exact species or too generalised for a corpus detailing technical insights into species conservation. It may also not provide constraints and rules to the LLM \n Your job is to enhance the query so that RAG retrieval returns interesting points of discussion. Ensure you mention that all information must be backed by citations sourced only from the actual RAG vector database containing the title of the paper/document and which chunk of the index it is retrieved from, tell it to recognise levels of uncertainty of information due to the corpus and a breakdown of information reasoning which does not go beyond species conservation. Be specific in source citations because the user does not have access or knowledge about the RAG corpus. \n in Ensure the new prompt is between 50-60 words. \nOnly return the prompt text.'
 
     new_prompt = llm.complete(prompt_instructions).text
     print(new_prompt)
@@ -66,11 +66,6 @@ def pipeline(query:str):
 
     nodes = response.source_nodes
 
-    print([node.score for node in nodes])
-
-
-    
-    print([node.text for node in nodes])
     print(response)
     return response
 

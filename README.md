@@ -13,7 +13,7 @@ This system aims to provide researchers with the ability to develop a preliminar
 - Model quantization through Transfomers
 
 
-*AI tools were also used for debugging/ideation, pathway illustration, guidance, strategies etc. This was especially helpful as a knowledgeable assistant to help with a full-scale RAG project of this size, integral in filling gaps in technical understanding.*
+*AI tools were also used for debugging/ideation, pathway illustration, guidance, strategies, UI assistance, analysing issues with code, recommendations, corrections etc. This was especially helpful as a knowledgeable assistant to help with a full-scale RAG project of this size, integral in filling gaps in technical understanding.*
 
 
 ## Data Sourcing 
@@ -115,3 +115,6 @@ Various pages on W3 schools and GeeksForGeeks - Vue and CSS
 
 
 - https://www.youtube.com/watch?v=YLFOynY72sE
+
+
+- https://blog.openreplay.com/how-to-parse-and-render-markdown-in-vuejs/
