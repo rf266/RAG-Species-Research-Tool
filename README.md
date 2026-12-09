@@ -118,3 +118,6 @@ Various pages on W3 schools and GeeksForGeeks - Vue and CSS
 
 
 - https://blog.openreplay.com/how-to-parse-and-render-markdown-in-vuejs/
+
+
+https://pip.pypa.io/en/stable/reference/requirements-file-format/
