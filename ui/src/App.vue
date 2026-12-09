@@ -7,20 +7,16 @@ const clicked = ref(false)
 const unparsed = ref('')
 const result = ref('')
 
-async function submit() {
+ async function submit() {
     clicked.value = true
     result.value = "Result loading..."
-    if(clicked.value===true && search_text.value.trim()) {
-        const ans = await fetch('http://localhost:8000/submit', {
-            method: "POST", 
-            headers: {"Content-Type": "application/json"},
-            body: JSON.stringify({"query": search_text.value})
-        })
-
-        const data = await ans.json()
+    if (clicked.value==true && search_text.value.trim()) {
+        const ans = await fetch('http://localhost:8000/submit', {method:"POST", headers:{'Content-Type':'application/json'}, body: JSON.stringify({
+            query:search_text.value,
+        })})
+        const data =  await ans.json()
         unparsed.value = data.answer
         clicked.value = false;
-        search_text.value="Enter keywords and query"
         result.value = marked.parse(unparsed.value)
         console.log(result.value)
     }
@@ -41,7 +37,7 @@ async function submit() {
 
 <div>
 <input v-model="search_text" placeholder="Enter your keywords and questions"/>
- <button @click="submit(search_text)">Submit</button>
+ <button @click="submit()">Submit</button>
 </div>
 <div>
    
