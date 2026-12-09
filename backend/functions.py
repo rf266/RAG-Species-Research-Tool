@@ -3,7 +3,7 @@ from llama_index.core.query_engine import RetrieverQueryEngine
 from llama_index.core import get_response_synthesizer
 from llama_index.core import Settings
 from llama_index.llms.groq import Groq
-from dotenv import load_dotenv
+
 import os 
 from llama_index.sparse_embeddings.fastembed import FastEmbedSparseEmbedding
 
@@ -16,7 +16,7 @@ from llama_index.core import VectorStoreIndex
 from llama_index.core.postprocessor import SentenceTransformerRerank
 from llama_index.core.vector_stores import MetadataFilters, ExactMatchFilter
 from llama_index.embeddings.cloudflare_workersai import CloudflareEmbedding
-load_dotenv()
+
 
 
 def pipeline(query:str):
