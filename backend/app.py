@@ -11,7 +11,7 @@ class Query(BaseModel):
 
 
 app.add_middleware(
-    CORSMiddleware, allow_origins=['http://localhost:5173'], allow_methods=["POST"]
+    CORSMiddleware, allow_origins=['https://rag-species-research-tool.vercel.app'], allow_methods=["POST"]
 )
 
 @app.post('/submit')
