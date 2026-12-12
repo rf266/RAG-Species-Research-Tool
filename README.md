@@ -124,3 +124,6 @@ Various pages on W3 schools and GeeksForGeeks - Vue and CSS
 
 
 - https://render.com/docs/deploy-fastapi
+
+
+- https://render.com/docs/language-support
