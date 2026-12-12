@@ -11,7 +11,7 @@ const result = ref('')
     clicked.value = true
     result.value = "Result loading..."
     if (clicked.value==true && search_text.value.trim()) {
-        const ans = await fetch('https://rag-species-research-tool-backend-gzt51dmlb.vercel.app/submit', {method:"POST", headers:{'Content-Type':'application/json'}, body: JSON.stringify({
+        const ans = await fetch('https://rag-species-research-tool.onrender.com/submit', {method:"POST", headers:{'Content-Type':'application/json'}, body: JSON.stringify({
             query:search_text.value,
         })})
         const data =  await ans.json()
