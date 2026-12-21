@@ -16,4 +16,9 @@ app.add_middleware(
 
 @app.post('/submit')
 def get_input( payload:Query):
-    return {"answer":str(functions.pipeline(payload.query))};
+    return {"answer":str(functions.pipeline(payload.query))}
+
+
+@app.post('/')
+def showstart():
+    return {"status":"Its working"}
