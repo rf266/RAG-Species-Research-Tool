@@ -19,6 +19,6 @@ def get_input( payload:Query):
     return {"answer":str(functions.pipeline(payload.query))}
 
 
-@app.post('/')
+@app.post('/chk')
 def showstart():
     return {"status":"Its working"}
