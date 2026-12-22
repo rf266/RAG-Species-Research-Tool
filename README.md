@@ -127,3 +127,12 @@ Various pages on W3 schools and GeeksForGeeks - Vue and CSS
 
 
 - https://render.com/docs/language-support
+
+
+- https://github.com/ruslanmv/How-to-Sync-Hugging-Face-Spaces-with-a-GitHub-Repository
+
+
+- https://huggingface.co/docs/hub/security-tokens#user-access-tokens
+
+
+- https://www.youtube.com/watch?v=GG_TuOeVTH0
