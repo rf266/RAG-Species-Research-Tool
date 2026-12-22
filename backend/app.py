@@ -3,6 +3,7 @@ from fastapi import FastAPI
 from functions import pipeline
 from fastapi.middleware.cors import CORSMiddleware
 import functions
+import gradio as gr
 from pydantic import BaseModel
 app = FastAPI()
 
