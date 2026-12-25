@@ -19,9 +19,9 @@ app.add_middleware(
 def get_input( payload:Query):
     return {"answer":str(functions.pipeline(payload.query))}
 
-def gradio_func():
+def gradio_func(input):
     return "gradio app"
 
-interface = gr.Interface(fn=gradio_func, outputs=gr.Textbox("outputs"))
+interface = gr.Interface(fn=gradio_func, inputs=gr.Textbox("Inputs"), outputs=gr.Textbox("outputs"))
 
 app = gr.mount_gradio_app(app, interface, path="/gradio")
