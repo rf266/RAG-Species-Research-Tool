@@ -136,3 +136,8 @@ Various pages on W3 schools and GeeksForGeeks - Vue and CSS
 
 
 - https://www.youtube.com/watch?v=GG_TuOeVTH0
+
+
+- https://git-scm.com/cheat-sheet
+
+- https://docs.github.com/en/get-started/using-git/splitting-a-subfolder-out-into-a-new-repository
