@@ -11,4 +11,3 @@ pydantic==2.12.5
 googleapis-common-protos==1.75.0
 grpcio==1.76.0
 uvicorn[standard]>=0.4.0
-gradio==6.15.2
