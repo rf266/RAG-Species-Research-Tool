@@ -5,6 +5,8 @@ from fastapi.middleware.cors import CORSMiddleware
 import functions
 import gradio as gr
 from pydantic import BaseModel
+import spaces
+from spaces.zero import startup
 app = FastAPI()
 
 class Query(BaseModel):
@@ -19,9 +21,14 @@ app.add_middleware(
 def get_input( payload:Query):
     return {"answer":str(functions.pipeline(payload.query))}
 
+@spaces.GPU(duration=30)
 def gradio_func(input):
     return "gradio app"
 
 interface = gr.Interface(fn=gradio_func, inputs=gr.Textbox("Inputs"), outputs=gr.Textbox("outputs"))
 
 app = gr.mount_gradio_app(app, interface, path="/gradio")
+
+startup()
+
+app.launch()
