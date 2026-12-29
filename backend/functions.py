@@ -67,9 +67,12 @@ def pipeline(query:str):
     query_engine = RetrieverQueryEngine(retriever=retriver, response_synthesizer=synth, node_postprocessors=[rerank])
     response = query_engine.query(new_prompt)
 
-
-    nodes = response.source_nodes
     
+    nodes = response.source_nodes
+    print([node.score for node in nodes])
+    print(nodes)
+
+
     print(response)
     return response
 
